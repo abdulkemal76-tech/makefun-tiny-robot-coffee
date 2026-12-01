@@ -16,7 +16,7 @@ A teal tiny robot with big bright eyes, an open smile and blush cheeks, wearing 
 
 ```sh
 python3 main.py
-# variant=A wrote /output/entry.png 1024x1024 157409 bytes
+# variant=A wrote /output/entry.png 1024x1024 40959 bytes
 ```
 
 ## License
